@@ -1,0 +1,1 @@
+var e=`Infinite HD`,t=5242880,n=[`883735f955c52b841a3659903c8c1683`,``,``,``,``,``,``,``,``,``,``,``,``,``,``,``,``,``,``,`b41426663e44eb9abb6648b9c8fb9bfd`],r=262144,i={name:e,totalSize:t,chunks:n,chunkSize:r};export{r as chunkSize,n as chunks,i as default,e as name,t as totalSize};

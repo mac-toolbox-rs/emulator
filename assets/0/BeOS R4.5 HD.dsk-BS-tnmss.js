@@ -1,0 +1,1 @@
+var e=`BeOS R4.5 HD`,t=0,n=[],r=262144,i={name:e,totalSize:0,chunks:n,chunkSize:r};export{r as chunkSize,n as chunks,i as default,e as name,t as totalSize};

@@ -1,0 +1,1 @@
+var e=`Mac OS 9.1 HD`,t=0,n=[],r=262144,i={name:e,totalSize:0,chunks:n,chunkSize:r};export{r as chunkSize,n as chunks,i as default,e as name,t as totalSize};

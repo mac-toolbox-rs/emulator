@@ -1,0 +1,1 @@
+var e=`System 1.0 (Original)`,t=419284,n=[`13ba6faa710324a2ed7137f0ff42a1c7`,`8d6b10376fe744f25335e06e38ca3bc3`],r=262144,i={name:e,totalSize:t,chunks:n,chunkSize:r};export{r as chunkSize,n as chunks,i as default,e as name,t as totalSize};
